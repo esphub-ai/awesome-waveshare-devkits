@@ -1,0 +1,10 @@
+{
+  "id": "2905a616-bb98-4f78-8569-c8d8845ed37f",
+  "name": "ESP32-S3-Zero & Pico RGB Blink",
+  "description": "Blink the onboard addressable LED on GPIO21 at low brightness.",
+  "boards": [
+    "waveshare/esp32-s3-zero-n8r8",
+    "waveshare/esp32-s3-pico"
+  ],
+  "upstream": "https://files.waveshare.com/wiki/ESP32-S3-Zero/Esp32-s3-zero-code.zip"
+}

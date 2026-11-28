@@ -1,0 +1,9 @@
+{
+  "id": "439528b9-2898-4e55-a595-a4ade435503f",
+  "name": "ESP32-S3-Nano Blink",
+  "description": "Blink the red channel of the onboard RGB LED (Arduino LED_RED, native GPIO46).",
+  "boards": [
+    "waveshare/esp32-s3-nano"
+  ],
+  "upstream": "https://files.waveshare.com/wiki/ESP32-S3-Nano/ESP32-S3-Nano-Demo-Code.zip"
+}
