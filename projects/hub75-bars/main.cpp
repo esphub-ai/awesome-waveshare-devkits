@@ -5,6 +5,7 @@
 extern "C" void app_main(void)
 {
     ESP_ERROR_CHECK(eh_agent_start());
+    ESP_ERROR_CHECK(eh_manage_wifi());
     Hub75Config config{};
     config.panel_width = 64;
     config.panel_height = 64;
