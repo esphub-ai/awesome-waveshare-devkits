@@ -1,9 +1,0 @@
-{
-  "id": "17f36361-d39a-452c-aa9d-d5ffdf493823",
-  "name": "ESP32-S3-RGB-Matrix HUB75 Bars",
-  "description": "Draw red, green and blue bands on an external 64 × 64 HUB75 RGB matrix. Connect the panel and its separate power supply.",
-  "boards": [
-    "waveshare/esp32-s3-rgb-matrix"
-  ],
-  "upstream": "https://github.com/waveshareteam/ESP32-S3-RGB-Matrix/blob/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/arduino_v3.3.7/01_SimpleTestShapes/01_SimpleTestShapes.ino"
-}
