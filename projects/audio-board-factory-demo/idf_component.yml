@@ -1,0 +1,3 @@
+dependencies:
+  audio_factory:
+    path: "${EH_PROJECT_DIR}/audio_factory"
