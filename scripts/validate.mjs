@@ -18,6 +18,10 @@ export const supportedBoards = new Set([
   "waveshare/esp32-s3-geek",
   "waveshare/esp32-s3-audio-board",
   "waveshare/esp32-s3-rgb-matrix",
+  "waveshare/esp32-c3-zero",
+  "waveshare/esp32-c6-zero",
+  "waveshare/esp32-c6-zero-b",
+  "waveshare/esp32-s3-zero-n4r2",
 ]);
 
 export const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
