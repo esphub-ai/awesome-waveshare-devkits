@@ -1,6 +1,6 @@
 # awesome-waveshare-devkits
 
-EspHub projects and firmware examples for **Waveshare ESP32-S3 DevKits and Boards**.
+EspHub projects and firmware examples for **Waveshare ESP32 DevKits and Boards**.
 
 ## Supported Boards
 
@@ -17,6 +17,10 @@ EspHub projects and firmware examples for **Waveshare ESP32-S3 DevKits and Board
 | `waveshare/esp32-s3-geek` | Waveshare ESP32-S3-GEEK | `esp32s3` | 16 MB (Quad) | Quad |
 | `waveshare/esp32-s3-audio-board` | Waveshare ESP32-S3-AUDIO-Board | `esp32s3` | 16 MB (Quad) | Octal |
 | `waveshare/esp32-s3-rgb-matrix` | Waveshare ESP32-S3-RGB-Matrix | `esp32s3` | 32 MB (Octal) | Octal |
+| `waveshare/esp32-c3-zero` | Waveshare ESP32-C3-Zero | `esp32c3` | 4 MB (Quad) | — |
+| `waveshare/esp32-c6-zero` | Waveshare ESP32-C6-Zero | `esp32c6` | 8 MB (Quad) | — |
+| `waveshare/esp32-c6-zero-b` | Waveshare ESP32-C6-Zero-B | `esp32c6` | 4 MB (Quad) | — |
+| `waveshare/esp32-s3-zero-n4r2` | Waveshare ESP32-S3-Zero-N4R2 | `esp32s3` | 4 MB (Quad) | Quad |
 
 ## Projects
 
@@ -38,10 +42,14 @@ python3 scripts/build.py --all --out dist
 
 ## Return to EspHub Bootloader
 
-Hold the listed button while powering on the board. Keep it pressed until the application samples it at startup.
+For boards with a recovery button in the table, hold it while powering on until the application samples it at startup.
 
-| Board | Button |
+| Board | Recovery method |
 |---|---|
 | `waveshare/esp32-s3-audio-board` | K2 |
+| `waveshare/esp32-c3-zero` | From EspHub while the app is online, or via an in-app action |
+| `waveshare/esp32-c6-zero` | From EspHub while the app is online, or via an in-app action |
+| `waveshare/esp32-c6-zero-b` | From EspHub while the app is online, or via an in-app action |
+| `waveshare/esp32-s3-zero-n4r2` | From EspHub while the app is online, or via an in-app action |
 
 For an in-app **Return to EspHub Bootloader** action, include `eh_agent.h` and call `eh_enter_bootloader()` after `eh_agent_start()` succeeds. The device restarts on success. If the call returns an error, report it in the application.

@@ -33,6 +33,27 @@ CHIP_IDS = {
 }
 
 BOARDS = {
+    "waveshare/esp32-c3-zero": {
+        "soc": "esp32c3",
+        "flash_mb": 4,
+        "flash_bus": "quad",
+    },
+    "waveshare/esp32-c6-zero": {
+        "soc": "esp32c6",
+        "flash_mb": 8,
+        "flash_bus": "quad",
+    },
+    "waveshare/esp32-c6-zero-b": {
+        "soc": "esp32c6",
+        "flash_mb": 4,
+        "flash_bus": "quad",
+    },
+    "waveshare/esp32-s3-zero-n4r2": {
+        "soc": "esp32s3",
+        "flash_mb": 4,
+        "flash_bus": "quad",
+        "psram": "quad",
+    },
     "waveshare/esp32-s3-dev-kit-n8r8": {
         "soc": "esp32s3",
         "flash_mb": 8,
