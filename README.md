@@ -24,7 +24,6 @@ EspHub projects and firmware examples for **Waveshare ESP32-S3 DevKits and Board
 |---|---|---|---|
 | `blink` | ESP32-S3-Nano Blink | `waveshare/esp32-s3-nano` | `439528b9-2898-4e55-a595-a4ade435503f` |
 | `hello-display` | ESP32-S3-GEEK Hello Display | `waveshare/esp32-s3-geek` | `bfd81d97-71c9-45af-8635-5989a8ca6e24` |
-| `hub75-bars` | ESP32-S3-RGB-Matrix HUB75 Bars | `waveshare/esp32-s3-rgb-matrix` | `17f36361-d39a-452c-aa9d-d5ffdf493823` |
 | `rgb-blink` | ESP32-S3 DevKits RGB Blink | `waveshare/esp32-s3-dev-kit-n8r8`, `waveshare/esp32-s3-dev-kit-n16r8`, `waveshare/esp32-s3-dev-kit-n16r8-u`, `waveshare/esp32-s3-dev-kit-n32r16v`, `waveshare/esp32-s3-tiny-n8r8`, `waveshare/esp32-s3-audio-board` | `bd4791fb-bc9c-4bf2-9ab3-41d4c6b012e0` |
 | `zero-pico-rgb-blink` | ESP32-S3-Zero & Pico RGB Blink | `waveshare/esp32-s3-zero-n8r8`, `waveshare/esp32-s3-pico` | `2905a616-bb98-4f78-8569-c8d8845ed37f` |
 
