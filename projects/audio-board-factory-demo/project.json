@@ -2,8 +2,18 @@
   "id": "bcbc617b-520c-4902-9429-b008e3a6fe63",
   "name": "ESP32-S3 Audio Board Factory Demo",
   "description": "Waveshare’s native ESP-IDF factory firmware with ESP-SR voice commands, microSD MP3 playback, and RGB ring controls.",
-  "boards": ["waveshare/esp32-s3-audio-board"],
+  "boards": [
+    "waveshare/esp32-s3-audio-board"
+  ],
   "upstream": "https://github.com/waveshareteam/ESP32-S3-AUDIO-Board/tree/c9307caaa05b5f9cfe42471e4936facbb93d23d4/examples/factory",
-  "tags": ["factory"],
-  "author_id": "waveshare"
+  "tags": [
+    "factory"
+  ],
+  "author_id": "waveshare",
+  "images": [
+    {
+      "file": "images/firmware-console.png",
+      "is_cover": true
+    }
+  ]
 }

@@ -27,4 +27,5 @@ idf_component_register(SRCS ${sources}
     PRIV_INCLUDE_DIRS ${includes}
     PRIV_REQUIRES driver esp_driver_gpio esp_driver_i2c esp_driver_i2s esp_timer fatfs sdmmc
         espressif__esp-sr espressif__esp_audio_simple_player
-        espressif__esp_io_expander_tca95xx_16bit espressif__led_strip)
+        espressif__esp_io_expander_tca95xx_16bit espressif__led_strip
+        espressif__esp_codec_dev espressif__gmf_core espressif__gmf_audio espressif__gmf_io)
