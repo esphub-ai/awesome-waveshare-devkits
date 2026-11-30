@@ -1,0 +1,10 @@
+{
+  "id": "81dbfc1b-b9c5-49fb-9262-3deefff59aa3",
+  "name": "ESP32-S3-RGB-Matrix Font Demo",
+  "description": "Waveshare’s native ESP-IDF LVGL 5×7 gradient font demonstration for HUB75 RGB LED matrices.",
+  "boards": ["waveshare/esp32-s3-rgb-matrix"],
+  "images": [{"file": "images/font-demo.png", "is_cover": true}],
+  "upstream": "https://github.com/waveshareteam/ESP32-S3-RGB-Matrix/tree/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/idf_v5.5.2",
+  "tags": [],
+  "author_id": "waveshare"
+}

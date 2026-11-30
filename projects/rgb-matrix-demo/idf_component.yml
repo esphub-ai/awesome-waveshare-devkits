@@ -1,0 +1,3 @@
+dependencies:
+  matrix_demo:
+    path: "${EH_PROJECT_DIR}/matrix_demo"
