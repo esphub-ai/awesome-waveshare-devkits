@@ -51,6 +51,7 @@ test("repository passes full manifest and entrypoint validation", async () => {
   const { sdk, projects } = await validateRepo();
   assert.match(sdk.tag, /^v\d+\.\d+\.\d+/);
   const expectedSlugs = [
+    "audio-board-factory-demo",
     "blink",
     "hello-display",
     "rgb-blink",
@@ -72,7 +73,7 @@ test("repository passes full manifest and entrypoint validation", async () => {
     }
     assert.equal(p.repo_path, `projects/${p.slug}`);
   }
-  assert.equal(totalTargets, 12);
+  assert.equal(totalTargets, 13);
 });
 
 test("detectImageContentType checks magic headers and extensions", () => {
@@ -94,7 +95,7 @@ test("planBuilds handles initial push, code edits, metadata-only edits, shared i
   const initial = planBuilds({ allProjects: all, changedFiles: null, sha });
   assert.equal(initial.version, "a".repeat(12));
   assert.equal(initial.buildProjects.length, all.length);
-  assert.equal(initial.buildTargets.length, 12);
+  assert.equal(initial.buildTargets.length, 13);
   assert.equal(initial.publish, true);
 
   const singleEdit = planBuilds({
@@ -127,7 +128,7 @@ test("planBuilds handles initial push, code edits, metadata-only edits, shared i
     eventName: "pull_request",
     sha,
   });
-  assert.equal(sharedEdit.buildTargets.length, 12);
+  assert.equal(sharedEdit.buildTargets.length, 13);
 
   const boardFiltered = planBuilds({
     allProjects: all,
@@ -149,7 +150,7 @@ test("planBuilds handles initial push, code edits, metadata-only edits, shared i
     sha,
   });
   assert.equal(tagged.version, "1.2.3");
-  assert.equal(tagged.buildTargets.length, 12);
+  assert.equal(tagged.buildTargets.length, 13);
   assert.equal(tagged.publish, true);
 });
 
@@ -213,6 +214,7 @@ test("syncProjectMetadata and publishReleaseDir exercise EspHub /v1 publish flow
   const existingImageSha = sha256(existingImageBytes);
   const newImageBytes = makeFakeWebp("new-screenshot");
   const newImageSha = sha256(newImageBytes);
+  const modelBytes = Buffer.from("raw ESP-SR model fixture");
 
   const server = http.createServer(async (req, res) => {
     const chunks = [];
@@ -277,6 +279,20 @@ test("syncProjectMetadata and publishReleaseDir exercise EspHub /v1 publish flow
       const uploaded = staged.get(parsed.app.upload_id);
       assert.ok(uploaded);
       assert.equal(sha256(uploaded.bytes), parsed.app.sha256);
+      if (parsed.version === "0.2.0") {
+        assert.equal(parsed.app_slot_size, 0x780000);
+        const [fat, model] = parsed.partitions;
+        assert.deepEqual(fat, { label: "flash_test", type: 1, subtype: 0x81, size: 528 * 1024 });
+        assert.equal(model.label, "model");
+        assert.equal(model.type, 1);
+        assert.equal(model.subtype, 0x82);
+        assert.equal(model.size, 5900 * 1024);
+        assert.equal(model.image_size, modelBytes.length);
+        assert.equal(model.sha256, sha256(modelBytes));
+        assert.deepEqual(staged.get(model.upload_id).bytes, modelBytes);
+      } else {
+        assert.equal(parsed.partitions, undefined);
+      }
       res.statusCode = 201;
       res.end(
         JSON.stringify({
@@ -343,25 +359,23 @@ test("syncProjectMetadata and publishReleaseDir exercise EspHub /v1 publish flow
     const distDir = join(work, "dist");
     await mkdir(distDir, { recursive: true });
     await writeFile(join(distDir, "app.bin"), appBytes);
-    await writeFile(
-      join(distDir, "build.json"),
-      JSON.stringify({
-        project_slug: "rgb-blink",
-        project_id: projectId,
-        board_id: "waveshare/esp32-s3-dev-kit-n8r8",
-        soc: "esp32s3",
-        version: "0.1.0",
-        sdk_version: "8.2.0",
-        idf_version: "5.5.4",
-        source_revision: "f".repeat(40),
-        app: {
-          file: "app.bin",
-          size: appBytes.length,
-          sha256: sha256(appBytes),
-          elf_sha256: "12".repeat(32),
-        },
-      }),
-    );
+    const descriptor = {
+      project_slug: "rgb-blink",
+      project_id: projectId,
+      board_id: "waveshare/esp32-s3-dev-kit-n8r8",
+      soc: "esp32s3",
+      version: "0.1.0",
+      sdk_version: "8.2.0",
+      idf_version: "5.5.4",
+      source_revision: "f".repeat(40),
+      app: {
+        file: "app.bin",
+        size: appBytes.length,
+        sha256: sha256(appBytes),
+        elf_sha256: "12".repeat(32),
+      },
+    };
+    await writeFile(join(distDir, "build.json"), JSON.stringify(descriptor));
 
     const release = await publishReleaseDir({
       dir: distDir,
@@ -372,6 +386,33 @@ test("syncProjectMetadata and publishReleaseDir exercise EspHub /v1 publish flow
     assert.equal(release.status, 201);
     assert.equal(release.body.version, "0.1.0");
     assert.equal(release.body.promoted, true);
+
+    const model = {
+      label: "model",
+      type: 1,
+      subtype: 0x82,
+      size: 5900 * 1024,
+      file: "partitions/model.bin",
+      image_size: modelBytes.length,
+      sha256: sha256(modelBytes),
+    };
+    const distPartitions = join(distDir, "partitions");
+    await mkdir(distPartitions);
+    await writeFile(join(distPartitions, "model.bin"), modelBytes);
+    await writeFile(join(distDir, "build.json"), JSON.stringify({
+      ...descriptor,
+      version: "0.2.0",
+      board_id: "waveshare/esp32-s3-audio-board",
+      app_slot_size: 0x780000,
+      partitions: [{ label: "flash_test", type: 1, subtype: 0x81, size: 528 * 1024 }, model],
+    }));
+    const customRelease = await publishReleaseDir({
+      dir: distDir,
+      apiUrl,
+      apiKey: "ak_test_personal_key",
+      promote: true,
+    });
+    assert.equal(customRelease.status, 201);
 
     const tmpRepo = join(work, "repo");
     await mkdir(join(tmpRepo, "projects", "demo"), { recursive: true });

@@ -1,0 +1,14 @@
+diff --git a/examples/factory/main/speech_det_driver/mic_speech.c b/examples/factory/main/speech_det_driver/mic_speech.c
+--- a/examples/factory/main/speech_det_driver/mic_speech.c
++++ b/examples/factory/main/speech_det_driver/mic_speech.c
+@@ -140,6 +140,10 @@
+ void Speech_Init(void)
+ {
+     models = esp_srmodel_init("model"); // partition label defined in partitions.csv
++    if (!models) {
++        ESP_LOGE("speech", "The speech model image is unavailable");
++        return;
++    }
+     afe_config_t *afe_config = afe_config_init(esp_get_input_format(), models, AFE_TYPE_SR, AFE_MODE_LOW_COST);
+     afe_config->ns_init = false;
+     afe_config->vad_init = false;

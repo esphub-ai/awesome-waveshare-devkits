@@ -1,0 +1,19 @@
+{
+  "app_slot_size": 7864320,
+  "partitions": [
+    {
+      "label": "flash_test",
+      "type": "data",
+      "subtype": "fat",
+      "size": 540672,
+      "image": false
+    },
+    {
+      "label": "model",
+      "type": "data",
+      "subtype": "spiffs",
+      "size": 6041600,
+      "image": true
+    }
+  ]
+}
