@@ -1,0 +1,3 @@
+dependencies:
+  wireless_disk:
+    path: "${EH_PROJECT_DIR}/wireless_disk"
