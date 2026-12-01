@@ -1,7 +1,7 @@
 {
   "id": "bd4791fb-bc9c-4bf2-9ab3-41d4c6b012e0",
   "name": "ESP32-S3 DevKits RGB Blink",
-  "description": "Blink the onboard addressable LED on GPIO38 at low brightness.",
+  "description": "EspHub adaptation for Waveshare ESP32-S3-DEV-KIT-N8R8, Waveshare ESP32-S3-DEV-KIT-N16R8, Waveshare ESP32-S3-DEV-KIT-N16R8-U, Waveshare ESP32-S3-DEV-KIT-N32R16V, Waveshare ESP32-S3-Tiny-N8R8, and Waveshare ESP32-S3-AUDIO-Board based on espressif/esp-idf blink example (commit f5c3654a). Blink the onboard addressable LED on GPIO38 at low brightness.",
   "boards": [
     "waveshare/esp32-s3-dev-kit-n8r8",
     "waveshare/esp32-s3-dev-kit-n16r8",

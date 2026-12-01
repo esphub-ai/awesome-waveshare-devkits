@@ -1,7 +1,7 @@
 {
   "id": "7fd06041-a450-4349-ba16-cab60d6a9bd8",
   "name": "ESP32-S3-GEEK Wireless USB Drive",
-  "description": "Waveshare’s native ESP-IDF USB mass-storage and Wi-Fi file manager for a FAT-formatted microSD card.",
+  "description": "EspHub port of waveshareteam/ESP32-S3-GEEK (commit ec93b55c) for Waveshare ESP32-S3-GEEK. Waveshare’s native ESP-IDF USB mass-storage and Wi-Fi file manager for a FAT-formatted microSD card.",
   "boards": ["waveshare/esp32-s3-geek"],
   "images": [
     {"file": "images/file-server.png", "is_cover": true},
