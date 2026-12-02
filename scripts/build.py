@@ -393,6 +393,7 @@ def build_project(
         os.environ,
         IDF_TARGET=board["soc"],
         EH_PROJECT_DIR=str(project_dir.resolve()),
+        EH_BOARD_ID=board_id,
     )
     options = [
         f"-DSDKCONFIG={config}",
@@ -400,6 +401,7 @@ def build_project(
         f"-DEH_SDK_TAG={sdk_tag}",
         f"-DEH_PROJECT_DIR={project_dir.resolve()}",
         f"-DEH_APP_NAME={slug}",
+        f"-DEH_BOARD_ID={board_id}",
     ]
     if board.get("boot_key"):
         options.append("-DEH_BOOT_KEY=1")
