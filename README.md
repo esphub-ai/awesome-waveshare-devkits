@@ -27,14 +27,10 @@ EspHub projects and firmware examples for **Waveshare ESP32 DevKits and Boards**
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
 | `audio-board-factory-demo` | ESP32-S3 Audio Board Factory Demo | `waveshare/esp32-s3-audio-board` | `bcbc617b-520c-4902-9429-b008e3a6fe63` |
-| `audio-board-xiaozhi` | [Xiaozhi AI Voice Assistant for Audio Board](https://esphub.ai/projects/a56a7111-916a-47be-9747-454a73a90f00) | `waveshare/esp32-s3-audio-board` | `a56a7111-916a-47be-9747-454a73a90f00` |
-| `blink` | ESP32-S3-Nano Blink | `waveshare/esp32-s3-nano` | `439528b9-2898-4e55-a595-a4ade435503f` |
-| `hello-display` | ESP32-S3-GEEK Hello Display | `waveshare/esp32-s3-geek` | `bfd81d97-71c9-45af-8635-5989a8ca6e24` |
-| `rgb-blink` | ESP32-S3 DevKits RGB Blink | `waveshare/esp32-s3-dev-kit-n8r8`, `waveshare/esp32-s3-dev-kit-n16r8`, `waveshare/esp32-s3-dev-kit-n16r8-u`, `waveshare/esp32-s3-dev-kit-n32r16v`, `waveshare/esp32-s3-tiny-n8r8`, `waveshare/esp32-s3-audio-board` | `bd4791fb-bc9c-4bf2-9ab3-41d4c6b012e0` |
+| `audio-board-xiaozhi` | [Xiaozhi AI Voice Assistant for Audio Board](https://esphub.ai/projects/a75642a4-3cf4-4cd9-aace-cf740ed79418) | `waveshare/esp32-s3-audio-board` | `a75642a4-3cf4-4cd9-aace-cf740ed79418` |
 | `rgb-matrix-demo` | ESP32-S3-RGB-Matrix Font Demo | `waveshare/esp32-s3-rgb-matrix` | `81dbfc1b-b9c5-49fb-9262-3deefff59aa3` |
 | `wireless-usb-flash-drive` | ESP32-S3-GEEK Wireless USB Drive | `waveshare/esp32-s3-geek` | `7fd06041-a450-4349-ba16-cab60d6a9bd8` |
-| `xiaozhi` | [Xiaozhi AI Voice Assistant for RGB Matrix](https://esphub.ai/projects/2e11b08f-3e16-4a1f-bc1a-0ac49df80bf1) | `waveshare/esp32-s3-rgb-matrix` | `2e11b08f-3e16-4a1f-bc1a-0ac49df80bf1` |
-| `zero-pico-rgb-blink` | ESP32-S3-Zero & Pico RGB Blink | `waveshare/esp32-s3-zero-n8r8`, `waveshare/esp32-s3-pico` | `2905a616-bb98-4f78-8569-c8d8845ed37f` |
+| `xiaozhi` | [Xiaozhi AI Voice Assistant for RGB Matrix](https://esphub.ai/projects/a75642a4-3cf4-4cd9-aace-cf740ed79418) | `waveshare/esp32-s3-rgb-matrix` | `a75642a4-3cf4-4cd9-aace-cf740ed79418` |
 
 ## Local Validation & Build
 

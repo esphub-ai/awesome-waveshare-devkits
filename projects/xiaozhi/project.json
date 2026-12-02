@@ -1,5 +1,5 @@
 {
-  "id": "2e11b08f-3e16-4a1f-bc1a-0ac49df80bf1",
+  "id": "a75642a4-3cf4-4cd9-aace-cf740ed79418",
   "name": "Xiaozhi AI Voice Assistant for RGB Matrix",
   "description": "EspHub port of 78/xiaozhi-esp32 (commit 9f0dafb2) for Waveshare ESP32-S3-RGB-Matrix. Run the Xiaozhi AI voice assistant on the 64x64 HUB75 RGB LED matrix display with ES8311/ES7210 full-duplex audio, device-side AEC, on-device WakeNet9 wake word, and WebSocket/MQTT voice streaming. Requires binding the device to a Xiaozhi server account (xiaozhi.me).",
   "boards": [
@@ -22,5 +22,6 @@
     {
       "file": "images/voice-audio-sim.png"
     }
-  ]
+  ],
+  "sync_metadata": false
 }

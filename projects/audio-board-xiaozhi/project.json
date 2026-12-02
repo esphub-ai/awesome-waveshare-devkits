@@ -1,5 +1,5 @@
 {
-  "id": "a56a7111-916a-47be-9747-454a73a90f00",
+  "id": "a75642a4-3cf4-4cd9-aace-cf740ed79418",
   "name": "Xiaozhi AI Voice Assistant for Audio Board",
   "description": "EspHub port of 78/xiaozhi-esp32 (commit 9f0dafb2) for Waveshare ESP32-S3-AUDIO-Board. Run the Xiaozhi AI voice assistant with ES8311/ES7210 full-duplex audio, device-side AEC, on-device WakeNet9 wake word, 6-LED WS2812 RGB status ring, TCA9555 amplifier control, WebSocket/MQTT voice streaming, and optional plug-in JD9853 SPI LCD or DVP camera support. Requires binding the device to a Xiaozhi server account (xiaozhi.me).",
   "boards": [
@@ -19,5 +19,6 @@
     {
       "file": "images/audio-pipeline.png"
     }
-  ]
+  ],
+  "sync_metadata": false
 }
