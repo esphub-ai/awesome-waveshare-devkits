@@ -32,6 +32,7 @@ EspHub projects and firmware examples for **Waveshare ESP32 DevKits and Boards**
 | `rgb-blink` | ESP32-S3 DevKits RGB Blink | `waveshare/esp32-s3-dev-kit-n8r8`, `waveshare/esp32-s3-dev-kit-n16r8`, `waveshare/esp32-s3-dev-kit-n16r8-u`, `waveshare/esp32-s3-dev-kit-n32r16v`, `waveshare/esp32-s3-tiny-n8r8`, `waveshare/esp32-s3-audio-board` | `bd4791fb-bc9c-4bf2-9ab3-41d4c6b012e0` |
 | `rgb-matrix-demo` | ESP32-S3-RGB-Matrix Font Demo | `waveshare/esp32-s3-rgb-matrix` | `81dbfc1b-b9c5-49fb-9262-3deefff59aa3` |
 | `wireless-usb-flash-drive` | ESP32-S3-GEEK Wireless USB Drive | `waveshare/esp32-s3-geek` | `7fd06041-a450-4349-ba16-cab60d6a9bd8` |
+| `xiaozhi` | [Xiaozhi AI Voice Assistant for RGB Matrix](https://esphub.ai/projects/2e11b08f-3e16-4a1f-bc1a-0ac49df80bf1) | `waveshare/esp32-s3-rgb-matrix` | `2e11b08f-3e16-4a1f-bc1a-0ac49df80bf1` |
 | `zero-pico-rgb-blink` | ESP32-S3-Zero & Pico RGB Blink | `waveshare/esp32-s3-zero-n8r8`, `waveshare/esp32-s3-pico` | `2905a616-bb98-4f78-8569-c8d8845ed37f` |
 
 ## Local Validation & Build
