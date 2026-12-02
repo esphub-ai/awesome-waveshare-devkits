@@ -27,6 +27,7 @@ EspHub projects and firmware examples for **Waveshare ESP32 DevKits and Boards**
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
 | `audio-board-factory-demo` | ESP32-S3 Audio Board Factory Demo | `waveshare/esp32-s3-audio-board` | `bcbc617b-520c-4902-9429-b008e3a6fe63` |
+| `audio-board-xiaozhi` | Xiaozhi AI Voice Assistant for Audio Board | `waveshare/esp32-s3-audio-board` | `00000000-0000-4000-8000-000000000002` |
 | `blink` | ESP32-S3-Nano Blink | `waveshare/esp32-s3-nano` | `439528b9-2898-4e55-a595-a4ade435503f` |
 | `hello-display` | ESP32-S3-GEEK Hello Display | `waveshare/esp32-s3-geek` | `bfd81d97-71c9-45af-8635-5989a8ca6e24` |
 | `rgb-blink` | ESP32-S3 DevKits RGB Blink | `waveshare/esp32-s3-dev-kit-n8r8`, `waveshare/esp32-s3-dev-kit-n16r8`, `waveshare/esp32-s3-dev-kit-n16r8-u`, `waveshare/esp32-s3-dev-kit-n32r16v`, `waveshare/esp32-s3-tiny-n8r8`, `waveshare/esp32-s3-audio-board` | `bd4791fb-bc9c-4bf2-9ab3-41d4c6b012e0` |
