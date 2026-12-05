@@ -2,6 +2,15 @@
 
 EspHub projects and firmware examples for **Waveshare ESP32 DevKits and Boards**.
 
+## On EspHub
+
+[EspHub](https://esphub.ai) gives coding agents such as Claude Code, Codex, and Cursor MCP tools to build, wirelessly OTA-flash, roll back, and remotely access ESP32 boards. The projects in this repository are published to the EspHub catalog and can be installed over the air.
+
+- **Board pages:** [Waveshare ESP32-S3-DEV-KIT-N8R8](https://esphub.ai/boards/waveshare/esp32-s3-dev-kit-n8r8) · [Waveshare ESP32-S3-DEV-KIT-N16R8](https://esphub.ai/boards/waveshare/esp32-s3-dev-kit-n16r8) · [Waveshare ESP32-S3-DEV-KIT-N16R8-U](https://esphub.ai/boards/waveshare/esp32-s3-dev-kit-n16r8-u) · [Waveshare ESP32-S3-DEV-KIT-N32R16V](https://esphub.ai/boards/waveshare/esp32-s3-dev-kit-n32r16v) · [Waveshare ESP32-S3-Zero-N8R8](https://esphub.ai/boards/waveshare/esp32-s3-zero-n8r8) · [Waveshare ESP32-S3-Tiny-N8R8](https://esphub.ai/boards/waveshare/esp32-s3-tiny-n8r8) · [Waveshare ESP32-S3-Nano](https://esphub.ai/boards/waveshare/esp32-s3-nano) · [Waveshare ESP32-S3-Pico](https://esphub.ai/boards/waveshare/esp32-s3-pico) · [Waveshare ESP32-S3-GEEK](https://esphub.ai/boards/waveshare/esp32-s3-geek) · [Waveshare ESP32-S3-AUDIO-Board](https://esphub.ai/boards/waveshare/esp32-s3-audio-board) · [Waveshare ESP32-S3-RGB-Matrix](https://esphub.ai/boards/waveshare/esp32-s3-rgb-matrix) · [Waveshare ESP32-C3-Zero](https://esphub.ai/boards/waveshare/esp32-c3-zero) · [Waveshare ESP32-C6-Zero](https://esphub.ai/boards/waveshare/esp32-c6-zero) · [Waveshare ESP32-C6-Zero-B](https://esphub.ai/boards/waveshare/esp32-c6-zero-b) · [Waveshare ESP32-S3-Zero-N4R2](https://esphub.ai/boards/waveshare/esp32-s3-zero-n4r2)
+- **Project pages:** [ESP32-S3 Audio Board Factory Demo](https://esphub.ai/projects/esp32-s3-audio-board-factory-demo) · [ESP32-S3-RGB-Matrix Font Demo](https://esphub.ai/projects/esp32-s3-rgb-matrix-font-demo) · [ESP32-S3-GEEK Wireless USB Drive](https://esphub.ai/projects/esp32-s3-geek-wireless-usb-drive) · [Xiaozhi AI Voice Assistant](https://esphub.ai/projects/xiaozhi-ai-voice-assistant)
+- **Compare:** [ESP32-S3 boards with display](https://esphub.ai/boards/best/esp32-s3-display) · [ESP32 boards for voice & AI assistants](https://esphub.ai/boards/best/esp32-voice-ai) · [Wi-Fi 6 / Thread / Zigbee boards](https://esphub.ai/boards/best/esp32-wifi6-thread)
+- **Browse:** [All Waveshare boards](https://esphub.ai/boards/waveshare) · [All ESP32 boards](https://esphub.ai/boards) · [All projects](https://esphub.ai/projects)
+
 ## Supported Boards
 
 | Board ID | Model | SoC | Flash | PSRAM |
